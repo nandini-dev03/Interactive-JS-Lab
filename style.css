@@ -1,0 +1,208 @@
+
+/* General Settings */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f5f6fa;
+    color: #333;
+    line-height: 1.6;
+}
+
+/* Header */
+header {
+    background-color: #263238;
+    color: white;
+    text-align: center;
+    padding: 30px 15px;
+}
+
+header h1 {
+    font-size: 32px;
+    margin-bottom: 5px;
+}
+
+header p {
+    color: #cfd8dc;
+}
+
+/* Navigation */
+nav {
+    margin-top: 20px;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    padding: 8px 12px;
+    border-radius: 5px;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    background-color: #ff7043;
+}
+
+/* Main Content */
+main {
+    width: 90%;
+    max-width: 1100px;
+    margin: 30px auto;
+}
+
+/* Sections */
+section {
+    background-color: white;
+    padding: 30px;
+    margin-bottom: 25px;
+    border-radius: 10px;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.07);
+    scroll-margin-top: 20px;
+}
+
+section h2 {
+    color: #e64a19;
+    margin-bottom: 12px;
+}
+
+section p {
+    margin-bottom: 18px;
+}
+
+/* Buttons */
+button {
+    background-color: #e64a19;
+    color: white;
+    border: none;
+    padding: 11px 18px;
+    margin: 6px 4px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+button:hover {
+    background-color: #bf360c;
+}
+
+/* Input Fields */
+input {
+    width: 100%;
+    max-width: 400px;
+    padding: 12px;
+    margin: 10px 0;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 14px;
+}
+
+/* Output Areas */
+#scopeOutput,
+#functionOutput,
+#eventOutput,
+#triggerOutput,
+#popupOutput {
+    margin-top: 15px;
+    padding: 12px;
+    background-color: #fff3e0;
+    border-left: 4px solid #e64a19;
+    border-radius: 5px;
+    min-height: 10px;
+}
+
+/* Food Menu */
+#foodMenu {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 18px;
+    margin: 20px 0;
+}
+
+.food-card {
+    padding: 20px;
+    border: 1px solid #eee;
+    border-radius: 8px;
+    text-align: center;
+    background-color: #fffaf7;
+}
+
+.food-card h3 {
+    margin-bottom: 8px;
+    color: #263238;
+}
+
+.food-card p {
+    color: #e64a19;
+    font-weight: bold;
+}
+
+/* Shopping Cart */
+#cartItems {
+    margin: 15px 0;
+}
+
+.cart-item {
+    padding: 12px;
+    border-bottom: 1px solid #ddd;
+}
+
+#billDetails {
+    background-color: #f5f6fa;
+    padding: 18px;
+    border-radius: 8px;
+    margin: 15px 0;
+}
+
+#billDetails p {
+    margin: 5px 0;
+}
+
+/* Footer */
+footer {
+    background-color: #263238;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 30px;
+}
+
+/* Mobile Responsive Design */
+@media (max-width: 600px) {
+    header h1 {
+        font-size: 25px;
+    }
+
+    nav {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    main {
+        width: 94%;
+    }
+
+    section {
+        padding: 20px;
+    }
+}
+
+.food-image {
+    width: 100%;
+    height: 160px;
+    object-fit: cover;
+    border-radius: 8px;
+    margin-bottom: 12px;
+}
